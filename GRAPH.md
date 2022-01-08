@@ -4,7 +4,7 @@ This class imports/recognizes Edge and Node.
  
 Each graph has the following functions:
 
-## Functions: 
+## Functions
 * build_graph - deserializes a json object (dictionary) and creates a list of nodes and edges that represent the graph. 
 * v_size - returns the number of nodes in the graph
 * e_size - returns the number of edges in the graph
