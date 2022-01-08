@@ -3,7 +3,7 @@ The agent class imports/recognizes Pokemon and Point2D.
 
 Each agent has the following: 
 
-## Parameters: 
+## Parameters
 * ID 
 * value (how many points she has collected at any point)
 * src (where she is/was)
@@ -13,7 +13,7 @@ Each agent has the following:
 * future_calls (a list of the next nodes she will be visiting)
 * pokemons (a list of pokemons she is in charge of catching)
 
-## Functions:
+## Functions
 * update_agent - updates the agents info throughout the game
 * getId - returns the agent's id 
 * getValue - returns the amount of points the agent has collected so far
