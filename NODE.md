@@ -2,14 +2,14 @@ This class represents the nodes on the graph. The class imports/recognizes Edge 
 
 Each node has the following: 
 
-## Parameters: 
+## Parameters
 * _id - an int representing the node
 * _pos - the Point2D position of the node on the graph
 * weight - initially set to zero, used in Dijskra's Shortest Path
 * inEdges - a dictionary of edges entering the node
 * outEdges - a dictionary of edges exiting the node
 
-## Functions: 
+## Functions
 * getID - returns the node's ID
 * getPos - returns the node's position on the graph
 * getOutEdges - returns the node's dictionary of outEdges
