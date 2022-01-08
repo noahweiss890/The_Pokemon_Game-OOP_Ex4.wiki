@@ -1,5 +1,4 @@
-## **Agents**
-***
+
 The agent class imports/recognizes Pokemon and Point2D.
 
 Each agent has the following: 
