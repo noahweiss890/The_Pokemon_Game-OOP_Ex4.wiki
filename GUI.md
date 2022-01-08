@@ -19,3 +19,9 @@ Case 11:
 Case 13: 
 
 ![case_13](https://user-images.githubusercontent.com/93292546/148660676-bf4aecc8-1f11-4378-95c1-5a9d2f783676.png)
+
+Here is a short clip of the game in action! (Case 13)
+
+
+![](https://user-images.githubusercontent.com/93292546/148662880-f44bd523-80a7-49ac-b219-a73fdcc4047c.mov)
+
